@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+*.jsonl
+*.log
+*.seen
+*.db*
+*.zip
+.gemini/
+.vscode/
+.DS_Store
+Thumbs.db
